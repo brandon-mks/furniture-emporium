@@ -1,0 +1,48 @@
+body {
+  background-color: #544b3d;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+  margin-bottom: 5px;
+  padding: 10px 10px;
+  color: #f9f4f6;
+  text-align: center;
+}
+
+header h1 {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+article {
+  background-color: rgb(250, 250, 250);
+  margin: 20px 10px;
+  padding: 10px 10px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+article h2 {
+  color: #373128;
+}
+
+p.sale {
+  color: #134e3c;
+  font-weight: bolder;
+  font-size: 1.3rem;
+}
+
+p > s {
+  margin-left: 2px;
+  color: black;
+  font-weight: normal;
+  font-size: 0.9rem;
+}
+
+button {
+  size: 1.1rem;
+  background-color: #e5e2dc;
+}
+
+button:hover {
+  background-color: rgb(250, 250, 250);
+}
