@@ -19,10 +19,15 @@ article {
   margin: 20px 10px;
   padding: 10px 10px;
   font-family: Arial, Helvetica, sans-serif;
+  width: 500px;
 }
 
 article h2 {
   color: #373128;
+}
+
+.products {
+  justify-items: center;
 }
 
 p.sale {
@@ -34,6 +39,7 @@ p.sale {
 p > s {
   margin-left: 2px;
   color: black;
+  opacity: 70%;
   font-weight: normal;
   font-size: 0.9rem;
 }
